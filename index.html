@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="杨艳川 - 电气工程及其自动化（智能控制）专业个人主页">
+    <meta name="author" content="杨艳川">
+    <title>杨艳川 | 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+</head>
+<body>
+
+    <!-- 滚动进度条 -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">杨艳川</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#skills" class="nav-link">技能</a></li>
+                <li><a href="#projects" class="nav-link">项目经历</a></li>
+                <li><a href="#contact" class="nav-link">联系方式</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 首页 / Hero -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="floating-shapes">
+                <span class="shape shape-1"></span>
+                <span class="shape shape-2"></span>
+                <span class="shape shape-3"></span>
+                <span class="shape shape-4"></span>
+            </div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting reveal">你好，欢迎来到我的主页 👋</p>
+            <h1 class="hero-name reveal">杨艳川</h1>
+            <p class="hero-title reveal">
+                <span class="title-text">电气工程及其自动化</span>
+                <span class="title-divider">|</span>
+                <span class="title-text">智能控制</span>
+            </p>
+            <p class="hero-intro reveal">
+                你好，我是杨艳川，一名电气工程及其自动化（智能控制）专业的本科生。我热爱PLC编程与嵌入式开发，擅长将控制理论与工程实践相结合。课余时间学习Web开发与Python，持续拓宽技术视野，致力于成为一名优秀的控制工程师。
+            </p>
+            <div class="hero-buttons reveal">
+                <a href="#projects" class="btn btn-primary">查看项目</a>
+                <a href="#contact" class="btn btn-outline">联系我</a>
+            </div>
+            <div class="hero-scroll reveal">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-text">向下滚动</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">ABOUT</span>
+                <h2 class="section-title">关于我</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-card reveal">
+                    <div class="about-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-inner">杨</div>
+                    </div>
+                    <h3>电气工程本科生</h3>
+                    <p class="about-text">
+                        我是一名电气工程及其自动化（智能控制）方向的在校大学生，对工业自动化、嵌入式系统和控制算法充满热情。在校期间，我系统学习了电路原理、自动控制理论、电机与拖动、可编程控制器等核心课程，并积极参与各类课程实践项目。
+                    </p>
+                    <p class="about-text">
+                        我相信"动手实践"是工程师最好的老师。从STM32的最小系统搭建到PLC梯形图编程，从PID参数整定到Web前端开发，我始终保持着对新技术的探索欲。未来，我希望在工业控制与智能系统领域深耕，将所学转化为真正的工程价值。
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card reveal">
+                        <div class="stat-number" data-target="7">0</div>
+                        <div class="stat-label">技能方向</div>
+                    </div>
+                    <div class="stat-card reveal">
+                        <div class="stat-number" data-target="2">0</div>
+                        <div class="stat-label">课程项目</div>
+                    </div>
+                    <div class="stat-card reveal">
+                        <div class="stat-number" data-target="100" data-suffix="%">0</div>
+                        <div class="stat-label">学习热情</div>
+                    </div>
+                    <div class="stat-card reveal">
+                        <div class="stat-number" data-target="∞" data-text="true">0</div>
+                        <div class="stat-label">探索精神</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">SKILLS</span>
+                <h2 class="section-title">专业技能</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-level="85">
+                    <div class="skill-icon">🌐</div>
+                    <h3 class="skill-name">HTML</h3>
+                    <p class="skill-desc">语义化标签、页面结构与布局</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 85%"></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="80">
+                    <div class="skill-icon">🎨</div>
+                    <h3 class="skill-name">CSS</h3>
+                    <p class="skill-desc">Flexbox/Grid 布局、动画与响应式</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 80%"></div>
+                        <span class="skill-percent">80%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="75">
+                    <div class="skill-icon">⚡</div>
+                    <h3 class="skill-name">JavaScript</h3>
+                    <p class="skill-desc">DOM 操作、交互逻辑与动画</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 75%"></div>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="90">
+                    <div class="skill-icon">🔧</div>
+                    <h3 class="skill-name">C 语言</h3>
+                    <p class="skill-desc">嵌入式开发、STM32 编程基础</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 90%"></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="70">
+                    <div class="skill-icon">🐍</div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-desc">数据处理、自动化脚本与工具开发</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 70%"></div>
+                        <span class="skill-percent">70%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="88">
+                    <div class="skill-icon">📡</div>
+                    <h3 class="skill-name">电气工程基础</h3>
+                    <p class="skill-desc">电路分析、自动控制原理、电机与拖动</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 88%"></div>
+                        <span class="skill-percent">88%</span>
+                    </div>
+                </div>
+                <div class="skill-card reveal" data-level="85">
+                    <div class="skill-icon">⚙️</div>
+                    <h3 class="skill-name">PLC 与智能控制</h3>
+                    <p class="skill-desc">西门子 S7 系列、梯形图编程、PID 控制</p>
+                    <div class="skill-bar">
+                        <div class="skill-fill" style="--w: 85%"></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">PROJECTS</span>
+                <h2 class="section-title">项目经历</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- 项目一 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-bg project-bg-1">
+                            <span class="project-emoji">🌡️</span>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-course">嵌入式系统设计 · 课程项目</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">STM32</span>
+                        <span class="project-tag">PID 控制</span>
+                        <span class="project-tag">传感器</span>
+                        <h3 class="project-title">基于 STM32 的智能温控系统</h3>
+                        <p class="project-desc">
+                            使用 STM32 微控制器结合 DS18B20 温度传感器，实现温度的实时采集与 PID 闭环控制。通过 PWM 调节加热器功率，使温度稳定在设定值附近，控制精度达 ±0.5℃。系统配备 OLED 显示屏实时展示温度曲线与参数。
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>DS18B20 温度实时采集</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>PID 闭环算法控制</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>OLED 温度曲线显示</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>PWM 加热功率调节</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <small>技术栈：</small>
+                            <span>STM32F103</span>
+                            <span>C 语言</span>
+                            <span>DS18B20</span>
+                            <span>OLED</span>
+                            <span>PID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目二 -->
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-bg project-bg-2">
+                            <span class="project-emoji">🏭</span>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-course">可编程控制器原理 · 课程项目</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <span class="project-tag">PLC</span>
+                        <span class="project-tag">梯形图</span>
+                        <span class="project-tag">自动化</span>
+                        <h3 class="project-title">基于 PLC 的自动分拣控制系统</h3>
+                        <p class="project-desc">
+                            设计并实现一条基于西门子 S7-1200 PLC 的物料自动分拣线。利用光电传感器与电容传感器识别不同材质物料，通过气动执行机构完成分拣动作。采用梯形图（LAD）编程，实现全自动运行、急停保护与故障报警功能。
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>多传感器物料识别</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>气动执行分拣动作</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>梯形图全自动逻辑</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-dot"></span>
+                                <span>急停与故障报警</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <small>技术栈：</small>
+                            <span>S7-1200 PLC</span>
+                            <span>梯形图 LAD</span>
+                            <span>光电传感器</span>
+                            <span>气动元件</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">CONTACT</span>
+                <h2 class="section-title">联系方式</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <p class="contact-lead">
+                        感谢你浏览我的主页！如果你对我的专业方向感兴趣，或者有合作、交流的想法，欢迎通过以下方式联系我。
+                    </p>
+                    <div class="contact-list">
+                        <a href="mailto:mynameancho@outlook.com" class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-detail">
+                                <span class="contact-label">邮箱</span>
+                                <span class="contact-value">mynameancho@outlook.com</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Ancho" target="_blank" rel="noopener" class="contact-item">
+                            <div class="contact-icon">💻</div>
+                            <div class="contact-detail">
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-value">github.com/Ancho</span>
+                            </div>
+                        </a>
+                        <div class="contact-item">
+                            <div class="contact-icon">🎓</div>
+                            <div class="contact-detail">
+                                <span class="contact-label">专业</span>
+                                <span class="contact-value">电气工程及其自动化（智能控制）</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-card-inner">
+                        <div class="contact-badge">⚡ Open to Connect</div>
+                        <h3>一起交流技术吧！</h3>
+                        <p>无论是嵌入式开发、PLC 编程，还是 Web 前端，我都乐意与你探讨交流。</p>
+                        <a href="mailto:mynameancho@outlook.com" class="btn btn-primary btn-full">
+                            发送邮件
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">⚡ 杨艳川</span>
+                    <p>电气工程及其自动化（智能控制）</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">首页</a>
+                    <a href="#about">关于我</a>
+                    <a href="#skills">技能</a>
+                    <a href="#projects">项目经历</a>
+                    <a href="#contact">联系方式</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 杨艳川 · 用 ❤️ 与 ⚡ 打造 · 致力于智能控制</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部 -->
+    <button class="back-to-top" id="backToTop" aria-label="返回顶部">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
